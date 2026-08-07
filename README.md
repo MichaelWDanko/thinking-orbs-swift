@@ -16,7 +16,7 @@ WebView, WebGL, Metal shaders, image assets, or runtime dependencies.
 
 ## Requirements
 
-- Swift tools 6.2 or newer
+- Swift tools 6.1 or newer
 - macOS 13+, iOS 16+, tvOS 16+, or visionOS 1+
 
 ## Installation
