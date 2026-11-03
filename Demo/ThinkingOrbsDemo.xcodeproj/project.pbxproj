@@ -12,6 +12,7 @@
 		960D6A77F3A1F5581EA61821 /* ThinkingOrbsDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F74782D8AFF947D3F743E62 /* ThinkingOrbsDemoApp.swift */; };
 		AE8C01A7D587C3D8E875B568 /* ThinkingOrbs in Frameworks */ = {isa = PBXBuildFile; productRef = B8CEFA6DAE5F71FD47EAD953 /* ThinkingOrbs */; };
 		B803A3D030A1A9CA5C93A05F /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6841D896EA38ADF521CB6C72 /* PrivacyInfo.xcprivacy */; };
+		D501381AEA6FF827B97451E4 /* ThirdPartyNotices.txt in Resources */ = {isa = PBXBuildFile; fileRef = F15028B1CEAC895333E8A808 /* ThirdPartyNotices.txt */; };
 		DEC421BE0D19CDC5A6D90FFF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1D31E633558E2B3145431319 /* Assets.xcassets */; };
 		FCA9C7A4484A97C6B64A20D4 /* ThinkingOrbsDemoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC7A8A2FA397B3D1688532FE /* ThinkingOrbsDemoUITests.swift */; };
 /* End PBXBuildFile section */
@@ -29,13 +30,14 @@
 /* Begin PBXFileReference section */
 		1D31E633558E2B3145431319 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		2C9EC6BAC80523933108504A /* OrbMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrbMetadata.swift; sourceTree = "<group>"; };
+		42E602FDD3E39B964F2CB670 /* thinking-orbs-swift */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "thinking-orbs-swift"; path = ..; sourceTree = SOURCE_ROOT; };
 		6841D896EA38ADF521CB6C72 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		7D705E56073347135C168C02 /* ThinkingOrbsDemo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ThinkingOrbsDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		86658E4DB1823942B3B45A25 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		8F74782D8AFF947D3F743E62 /* ThinkingOrbsDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThinkingOrbsDemoApp.swift; sourceTree = "<group>"; };
 		AA8678C3D66C0DF3737DE130 /* ThinkingOrbsDemoUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ThinkingOrbsDemoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		BC7A8A2FA397B3D1688532FE /* ThinkingOrbsDemoUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThinkingOrbsDemoUITests.swift; sourceTree = "<group>"; };
-		DFB28094DD8652CB5538C3D4 /* publish-thinking-orbs */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "publish-thinking-orbs"; path = ..; sourceTree = SOURCE_ROOT; };
+		F15028B1CEAC895333E8A808 /* ThirdPartyNotices.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = ThirdPartyNotices.txt; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -85,6 +87,7 @@
 				2C9EC6BAC80523933108504A /* OrbMetadata.swift */,
 				6841D896EA38ADF521CB6C72 /* PrivacyInfo.xcprivacy */,
 				8F74782D8AFF947D3F743E62 /* ThinkingOrbsDemoApp.swift */,
+				F15028B1CEAC895333E8A808 /* ThirdPartyNotices.txt */,
 			);
 			path = ThinkingOrbsDemo;
 			sourceTree = "<group>";
@@ -92,7 +95,7 @@
 		F56DA08E368ED7C3C0BB0EFD /* Packages */ = {
 			isa = PBXGroup;
 			children = (
-				DFB28094DD8652CB5538C3D4 /* publish-thinking-orbs */,
+				42E602FDD3E39B964F2CB670 /* thinking-orbs-swift */,
 			);
 			name = Packages;
 			sourceTree = "<group>";
@@ -148,6 +151,7 @@
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
 					6FFAE723733B6AA863916D06 = {
+						DevelopmentTeam = PD8DBCPLQ4;
 						ProvisioningStyle = Automatic;
 					};
 					8FDC40098B4197BE9156E303 = {
@@ -185,6 +189,7 @@
 			files = (
 				DEC421BE0D19CDC5A6D90FFF /* Assets.xcassets in Resources */,
 				B803A3D030A1A9CA5C93A05F /* PrivacyInfo.xcprivacy in Resources */,
+				D501381AEA6FF827B97451E4 /* ThirdPartyNotices.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -304,12 +309,13 @@
 		4BB7874A3E25E51654F7E6FB /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = PD8DBCPLQ4;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Thinking Orbs";
+				INFOPLIST_KEY_CFBundleDisplayName = "Thinking Orbs for Swift";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -319,9 +325,9 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.michaelwdanko.ThinkingOrbsDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = com.michaelwdanko.ThinkingOrbs;
 				PRODUCT_MODULE_NAME = ThinkingOrbsApp;
-				PRODUCT_NAME = "Thinking Orbs";
+				PRODUCT_NAME = "Thinking Orbs for Swift";
 				SDKROOT = iphoneos;
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_VERSION = 6.0;
@@ -389,12 +395,13 @@
 		BE43ED7637237228BAC3D087 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = PD8DBCPLQ4;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Thinking Orbs";
+				INFOPLIST_KEY_CFBundleDisplayName = "Thinking Orbs for Swift";
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -404,9 +411,9 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.michaelwdanko.ThinkingOrbsDemo;
+				PRODUCT_BUNDLE_IDENTIFIER = com.michaelwdanko.ThinkingOrbs;
 				PRODUCT_MODULE_NAME = ThinkingOrbsApp;
-				PRODUCT_NAME = "Thinking Orbs";
+				PRODUCT_NAME = "Thinking Orbs for Swift";
 				SDKROOT = iphoneos;
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_VERSION = 6.0;
